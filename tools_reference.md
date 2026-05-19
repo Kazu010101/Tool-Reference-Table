@@ -2,7 +2,6 @@
 
 All tools referenced across the Phishing Analysis and Digital Forensics modules. Organized by category with download links, OS compatibility, cost, and best use cases.
 
-> Interactive HTML version: [View Tools Reference](./df_ph_tools_reference.html)
 
 ---
 
